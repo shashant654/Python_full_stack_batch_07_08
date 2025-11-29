@@ -25,9 +25,19 @@
 # Print("Prem")
 
 
-Student Registration form , EMployee registration form 
+# Student Registration form , EMployee registration form 
 
 
-name Or student_name
+# name Or student_name
 
-name OR employee_name
+# name OR employee_name
+
+
+
+
+# print("Vicky")
+
+
+
+my_variable = 100
+print(my_variable)

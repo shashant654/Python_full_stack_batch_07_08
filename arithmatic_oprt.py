@@ -11,12 +11,12 @@
 
 # x = 10 
 # y = 3
-# print("The addition of x and y is: ", x + y)    # 13
+# print("The addition of x and y is: ", x + y)    
 
 
 # x = 10 
 # y = 3
-# print("The subtraction of x and y is: ", x - y)    # 7
+# print("The subtraction of x and y is: ", x - y)   
 
 
 # x = 10 
@@ -31,7 +31,7 @@
 
 # x = 10 
 # y = 3
-# print("The division of x and y is: ", x / y)    # 3.33
+# print("The division of x and y is: ", x / y)     ## 3.3333333
 
 # 5. Floor Division operator ("//") :-
 
@@ -41,7 +41,7 @@
 
 # x = 10 
 # y = 3
-# print("The floor division of x and y is: ", x // y)    
+# print("The floor division of x and y is: ", x // y)    #3
 
 
 # modulus operator ("%") :-
@@ -52,12 +52,22 @@
 # y = 3
 # print("The modulus of x and y is: ", x % y)    
 
+
 # Exponentiation operator ("**") :-
 # => it gives us the power value after performing exponentiation operation.
 
 
 
 
-x = 10 
-y = 3
-print("The modulus of x and y is: ", x ** 3)    
+# x = 10 
+# y = 3
+# print("The Exponentiation of x and y is: ", x ** y)   # 1000 
+
+# print("The Exponentiation of x and y is: ", y ** x)   # 59049 
+
+
+
+# x = 9
+# y = 3
+# print(x / y)
+
