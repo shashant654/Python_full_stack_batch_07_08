@@ -1,6 +1,6 @@
 # Logical Operators :-
 
-# => it is used to combile two or more conditions.
+# => it is used to combine two or more conditions.
 # => it always returns boolean value ( True / False ).
 
 # types of logical operators :-
@@ -26,20 +26,20 @@
 
 
 # a = 10 
-# b = 20 
+b = 20 
 
-# print("first condition:", a > b and b > a )
-# print("second condition:", a == b and a < b)
-# print( "third condition:", a < b or  b < a)
-
-
+print("first condition:", a > b and b > a )
+print("second condition:", a == b and a < b)
+print( "third condition:", a < b or  b < a)
 
 
 
-# a = True 
-# b = False
-# print(not a)  # false 
-# print(not b)  # true
+
+
+a = True 
+b = False
+print(not a)  # false 
+print(not b)  # true
 
 
 
